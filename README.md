@@ -129,6 +129,10 @@ RUNNING --waktu habis--> DONE
 RUNNING / PAUSED / DONE --Stop/Reset--> PENDING
 ```
 
+## Hasil
+
+<img width="880" height="687" alt="image" src="https://github.com/user-attachments/assets/852a23df-eb90-4301-8082-22dde18d8aed" />
+
 ## Pemecahan Masalah
 
 | Masalah | Solusi |
